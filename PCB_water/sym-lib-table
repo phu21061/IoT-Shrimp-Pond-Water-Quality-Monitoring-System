@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TPFLOW") (type "KiCad") (uri "E:/TPPLOW/_shematic/ESP32-S3-DEVKITC-1-N8R2/ESP32-S3-DEVKITC-1-N8R2.kicad_sym") (options "") (descr "ESP32-S3 devckit V1"))
+)

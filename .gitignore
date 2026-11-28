@@ -1,0 +1,41 @@
+# PlatformIO build artifacts & libraries
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Clangd & IDE cache
+.cache/
+compile_commands.json
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch/
+.vscode/.browse.c_cpp.db*
+
+# Sensitive credentials & security keys
+secrets.h
+**/secrets.h
+*.crt
+*.key
+*.pem
+firebase_rules.json
+storage.rules
+
+# KiCad lock & temporary backup files
+*.lck
+~*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+_restore_backup_*/
+PCB_water/.history/
+**/.history/
+
+# Log files
+*.log
+log.txt
+log_.txt
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
